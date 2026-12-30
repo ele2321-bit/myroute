@@ -172,7 +172,7 @@ $('scarica').onclick=()=>{
   a.download='myroute-'+oggi()+'.json';a.click();
 };
 $('esci').onclick=async()=>{await db.auth.signOut();show('login')};
-dates();cats();start(store('mr_url'),store('mr_key')).catch(e=>{say(e.message);show('setup')});
+dates();cats();start('https://yrmpfzrskqifdvptckip.supabase.co','sb_publishable_2E6MgajjFn7Cgn19WxF-cw_7TF7VpUm').catch(e=>{say(e.message);show('setup')});
 </script>
 </body>
 </html>
